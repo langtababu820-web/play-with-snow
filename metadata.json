@@ -1,0 +1,8 @@
+{
+  "name": "Frostborough Plow",
+  "description": "A cozy 3D isometric snow-plowing game where you clear snow-covered town blocks against the clock, chain clean-drift combos, and upgrade your plow between shifts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
